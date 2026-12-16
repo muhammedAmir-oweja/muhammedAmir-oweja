@@ -48,9 +48,13 @@ A portfolio site built with the Next.js App Router, TypeScript, Tailwind CSS v4,
 
 **Stack:** Next.js · TypeScript · React · Tailwind CSS · Framer Motion
 
-## Currently Learning
+## Current Learning Interests
 
-My public repositories do not include a separate learning roadmap. My current project work gives me ongoing practice with full-stack application architecture, especially TypeScript/React interfaces and PHP/Laravel APIs.
+These are areas I’m currently learning about and exploring, not claims of professional expertise:
+
+- Machine Learning and Deep Learning
+- AI Application Development and Backend Integration
+- Blockchain Development
 
 ## GitHub Statistics
 
